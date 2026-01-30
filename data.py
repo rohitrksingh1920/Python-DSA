@@ -517,3 +517,196 @@
 
 # print("Duplicate elements count:", duplicate)
 # print("Unique elements count:", unique)
+
+
+#Check if two elements exist with a sum equal to a target value
+
+# import array as arr
+
+# arrName = arr.array('i', [2, 4, 6, 3, 8, 3, 9, 1, 0, 6])
+
+# target = 17
+# ele_exist = False
+# arrName = arr.array('i', sorted(arrName))
+
+# for i in range(0, len(arrName)-1):
+#     sum = arrName[i] + arrName[i+1]
+
+#     if sum == target:
+#         ele_exist = True
+#     else :
+#         ele_exist = False
+
+# if ele_exist == True:
+#     print('There exists such elements')
+# elif ele_exist == False:
+#     print('No such element exists')
+
+
+#Find the minimum element in an array
+
+# import array as arr
+
+# arrName = arr.array('i', [2, 4, 6, 8, 6 , 5, 2, 1, 6, 4, 3, -4])
+
+# #method 1 sort the array and return the index 0 element or
+
+# minimum = float('inf')
+
+# for val in arrName:
+#     minimum = min(minimum, val)
+
+# print(minimum) 
+
+
+#find the second minimum element; if none, print -1
+
+# import array as arr
+
+# arrName = arr.array('i', [2, 5, -3, 6, 8, -1, 4, 9, 7, -9])
+
+#method 1 is to sort the given array and return the index 1 or
+
+# minimum = float('inf')
+# s_min = float('inf')
+
+
+# if len(arrName) < 2:
+#     print(-1)
+    
+# for val in arrName:
+#     if val < minimum:
+#         s_min = minimum
+#         minimum = val
+#     elif minimum < val < s_min:
+#         s_min = val
+
+# if s_min == float('inf'):
+#     print(-1)
+# else:
+#     print(s_min)
+
+
+
+
+
+#Sum of max and min
+
+# import array as arr
+
+# arrName = arr.array('i', [2, 4, 7, -5, 4, -4, 5, -2, 5, 7, 9])
+
+# minimum = float('inf')
+# maximum = float('-inf')
+# for val in arrName:
+#     minimum = min(minimum, val)
+#     maximum = max(maximum, val)
+# print(maximum + minimum)
+
+
+
+
+#Duplicate in array
+
+# import array as arr
+
+# arrName = arr.array('i', [9, 5, 4, 7, 7, 2, 1, 7, 6, 8])
+# arrName = arr.array('i', sorted(arrName))
+
+# count = 0
+# i = 0
+
+# while i < len(arrName) - 1:
+#     if arrName[i] == arrName[i + 1]:
+#         count += 1
+
+#         while i < len(arrName) - 1 and arrName[i] == arrName[i + 1]:
+#             i += 1
+#     i += 1
+
+# print(arrName)
+# print(count)
+
+
+
+
+#find the missing number in an array 268, second max, max value
+
+
+# import array as arr
+# arrName = arr.array('i', [1, 3 , 4, 5, 6, 38, 68, 86, 9])
+
+# firstMax = float('-inf')   -math.inf
+# secMax = float('-inf')   -math.inf
+
+
+# for val in arrName:
+#     if firstMax < val:
+#         secMax = firstMax
+#         firstMax = val
+
+#     elif secMax < val and val != firstMax:
+#         secMax = val
+
+# print(secMax)
+
+
+
+
+
+
+# import array as arr
+
+# arrName = arr.array('i', [1, 4, 3, 8, 9, 2, 4, 8, 4])
+# n = len(arrName)
+
+# for i in range(0, n):
+#     if arrName[i] > arrName[i+1] and arrName[i] > arrName[i-1]:
+#         arrName[i] = arrName[i+1]
+#         arrName[i+1] = arrName[i+2]
+#         arrName[i-1] = arrName[i]
+
+# print(arrName)
+
+
+
+
+
+
+# arr = [2, 5, 3, 7, 5, 9]
+# n = len(arr)
+
+# for i in range(1, n - 1):
+#     if arr[i] > arr[i + 1] and arr[i] > arr[i - 1]:
+#         arr[i] = arr[i + 1]
+#         arr[i + 1] = arr[i]
+# isSorted = True
+# for i in range(n - 1):
+#     if arr[i] > arr[i + 1]:
+#         isSorted = False
+#         break
+
+# print(arr)
+# print(isSorted)
+
+
+
+#find max and second max from a given array
+
+import array as arr
+
+arrName = arr.array("i", [2, 3, 5, 7, 4, 8, 65, 3, 4, 78, 34, 676, 9,865])
+
+firstMax = float('-inf')
+secondMax = float('-inf')
+
+for val in arrName:
+    if firstMax < val:
+        secondMax = firstMax
+        firstMax = val
+
+    if firstMax < val < secondMax:
+        secondMax = val
+
+print(firstMax)
+print(secondMax)
